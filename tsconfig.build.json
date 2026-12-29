@@ -1,0 +1,14 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "allowImportingTsExtensions": false,
+    "declaration": true,
+    "emitDeclarationOnly": true,
+    "declarationDir": "./dist",
+    "rootDir": "./src",
+    "noEmit": false,
+    "types": []
+  },
+  "include": ["src"],
+  "exclude": ["test", "demo", "vite.config.ts", "vitest.config.ts", "src/**/*.stories.tsx"]
+}

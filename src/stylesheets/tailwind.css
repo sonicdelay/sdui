@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@source "../../src/**/*.{ts,tsx}";
+@source "../../demo/src/**/*.{ts,tsx}";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-background: var(--sd-color-bg);
+  --color-foreground: var(--sd-color-text);
+  --color-surface: var(--sd-color-surface);
+  --color-border: var(--sd-color-border);
+  --color-primary: var(--sd-color-primary);
+  --font-sans: var(--sd-font-family);
+}

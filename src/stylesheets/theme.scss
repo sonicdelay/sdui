@@ -1,0 +1,49 @@
+:root {
+  --sd-color-bg: #ffffff;
+  --sd-color-surface: #f6f8fb;
+  --sd-color-surface-raised: #ffffff;
+  --sd-color-surface-sunken: #f3f3f3;
+  --sd-color-surface-hover: #eeeeee;
+  --sd-color-text: #18202c;
+  --sd-color-muted: #667085;
+  --sd-color-border: #d9dee7;
+  --sd-color-border-strong: #c3cad6;
+  --sd-color-primary: #3457d5;
+  --sd-color-primary-hover: #2846b4;
+  --sd-color-primary-text: #ffffff;
+  --sd-color-primary-subtle: #d6ebff;
+  --sd-color-primary-subtle-text: #006ab1;
+  --sd-color-secondary: #e9ecf2;
+  --sd-color-danger: #c62828;
+  --sd-color-danger-hover: #a51f1f;
+  --sd-color-success: #1b7f4b;
+  --sd-color-warning: #a16207;
+  --sd-color-overlay: rgba(0, 0, 0, 0.05);
+  --sd-focus: #007fd4;
+  --sd-radius: 8px;
+  --sd-space: 0.75rem;
+  --sd-font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+.dark {
+  --sd-color-bg: #1e1e1e;
+  --sd-color-surface: #252526;
+  --sd-color-surface-raised: #2d2d2d;
+  --sd-color-surface-sunken: #1e1e1e;
+  --sd-color-surface-hover: #2a2d2e;
+  --sd-color-text: #d4d4d4;
+  --sd-color-muted: #9d9d9d;
+  --sd-color-border: #3c3c3c;
+  --sd-color-border-strong: #454545;
+  --sd-color-primary: #0e639c;
+  --sd-color-primary-hover: #1177bb;
+  --sd-color-primary-text: #ffffff;
+  --sd-color-primary-subtle: #094771;
+  --sd-color-primary-subtle-text: #ffffff;
+  --sd-color-secondary: #333333;
+  --sd-color-danger: #f14c4c;
+  --sd-color-danger-hover: #ff6a6a;
+  --sd-color-success: #73c991;
+  --sd-color-warning: #d7ba7d;
+  --sd-color-overlay: rgba(255, 255, 255, 0.07);
+}

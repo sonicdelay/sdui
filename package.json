@@ -1,0 +1,112 @@
+{
+  "name": "@sonicdelay/sdui",
+  "version": "0.2.0",
+  "description": "Reusable React 19 components following the SdComponentProps contract, split into container (smart) and controls (dumb) components.",
+  "type": "module",
+  "license": "CC-BY-ND-4.0",
+  "author": "Sascha Heß",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sonicdelay/sdui.git"
+  },
+  "homepage": "https://github.com/sonicdelay/sdui#readme",
+  "bugs": {
+    "url": "https://github.com/sonicdelay/sdui/issues"
+  },
+  "keywords": [
+    "react",
+    "react19",
+    "components",
+    "typescript",
+    "scss",
+    "vite",
+    "storybook",
+    "playwright",
+    "sdui"
+  ],
+  "files": [
+    "dist",
+    "src/stylesheets",
+    "ai",
+    "README.md",
+    "LICENSE"
+  ],
+  "sideEffects": [
+    "**/*.css",
+    "**/*.scss"
+  ],
+  "main": "./dist/sdui.js",
+  "module": "./dist/sdui.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/sdui.js",
+      "default": "./dist/sdui.js"
+    },
+    "./styles.css": "./dist/styles.css",
+    "./scss": "./src/stylesheets/main.scss",
+    "./tailwind.css": "./src/stylesheets/tailwind.css",
+    "./package.json": "./package.json"
+  },
+  "scripts": {
+    "dev": "vite build --watch",
+    "storybook": "storybook dev -p 6006",
+    "build": "vite build && tsc -p tsconfig.build.json",
+    "build:demo": "vite build --config demo/vite.config.ts",
+    "build:storybook": "storybook build -o storybook-static",
+    "demo": "vite --config demo/vite.config.ts",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "check:components": "node scripts/check-component-props.mjs",
+    "test": "vitest run --project=unit",
+    "test:watch": "vitest --project=unit",
+    "test:storybook": "vitest run --project=storybook",
+    "test:playwright": "playwright test",
+    "test:playwright:ui": "playwright test --ui",
+    "test:all": "npm run test && npm run test:storybook && npm run test:playwright",
+    "playwright:install": "playwright install --with-deps chromium",
+    "verify": "npm run check:components && npm run typecheck && npm test && npm run build && npm run build:demo && npm run test:playwright",
+    "verify:all": "npm run verify && npm run build:storybook && npm run test:storybook",
+    "prepublishOnly": "npm run verify",
+    "pack:dry": "npm pack --dry-run",
+    "publish:dry": "npm publish --dry-run --access public",
+    "publish:npm": "npm publish --access public",
+    "deploy:npm": "npm publish --access public",
+    "release:patch": "npm version patch -m 'chore: release %s' && npm publish --access public",
+    "release:minor": "npm version minor -m 'chore: release %s' && npm publish --access public",
+    "release:major": "npm version major -m 'chore: release %s' && npm publish --access public"
+  },
+  "peerDependencies": {
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@storybook/addon-docs": "^11.1.1",
+    "@storybook/addon-vitest": "^11.1.1",
+    "@storybook/react-vite": "^11.1.1",
+    "@tailwindcss/vite": "^4.3.5",
+    "@testing-library/dom": "^10.4.0",
+    "@testing-library/jest-dom": "^6.6.3",
+    "@testing-library/react": "^16.3.0",
+    "@testing-library/user-event": "^14.6.1",
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^5.0.0",
+    "@vitest/browser": "^5.1.2",
+    "@vitest/browser-playwright": "^5.1.2",
+    "jsdom": "^26.0.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "sass-embedded": "^1.90.0",
+    "storybook": "^11.1.1",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^5.9.0",
+    "vite": "^7.0.0",
+    "vitest": "^5.1.2"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

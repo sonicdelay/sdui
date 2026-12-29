@@ -1,0 +1,62 @@
+body {
+  margin: 0;
+  background: var(--sd-color-surface);
+  color: var(--sd-color-text);
+  font-family: var(--sd-font-family);
+}
+
+.demo {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 2rem 1.25rem 4rem;
+
+  &__header {
+    margin-bottom: 2rem;
+  }
+
+  &__grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1rem;
+    align-items: start;
+  }
+
+  &__row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem;
+  }
+
+  &__pane,
+  &__split-pane {
+    flex: 1;
+    min-width: 0;
+  }
+
+  &__split {
+    display: flex;
+    min-height: 60px;
+  }
+}
+
+.demo-panel {
+  background: var(--sd-color-bg);
+}
+
+.demo-log {
+  margin-top: 2rem;
+
+  &__list {
+    margin: 0;
+    padding: 0 1.25rem 1.25rem;
+    list-style: none;
+    font-family: ui-monospace, SFMono-Regular, monospace;
+    font-size: 0.8rem;
+  }
+
+  &__item {
+    padding: 0.25rem 0;
+    border-bottom: 1px solid var(--sd-color-surface);
+  }
+}
