@@ -1,6 +1,6 @@
 {
   "name": "@sonicdelay/sdui",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Reusable React 19 components following the SdComponentProps contract, split into container (smart) and controls (dumb) components.",
   "type": "module",
   "license": "CC-BY-ND-4.0",
